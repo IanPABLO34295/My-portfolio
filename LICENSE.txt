@@ -1,6 +1,6 @@
 The MIT License (MIT)
 
-Copyright (c) 2026 Pablo ian (https://codepen.io/editor/Pablo-ian/pen/01a10ccf-618c-772e-b942-8e5620502943)
+Copyright (c) 2026 Pablo ian (https://codepen.io/editor/Pablo-ian/pen/01a226a2-3fc3-7ea1-aa39-a2fc4d5f373a)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
